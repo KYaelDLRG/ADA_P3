@@ -139,7 +139,16 @@ Al observar los datos, surge una clara distinción en la eficiencia de ejecució
 ---
 
 ## 📸 Galería de Evidencias
-![Captura de Compilación y Ejecución](URL_DE_TU_IMAGEN_AQUI)
+
+La validación visual es el testimonio final de nuestra odisea. A continuación, se presentan las capturas que certifican la victoria sobre la complejidad en ambos ecosistemas.
+
+| 🦀 Implementación en Rust (Local) | 🐍 Implementación en Python (Nube) |
+| :---: | :---: |
+| ![Captura de Rust](image-1.png) | ![Captura de Python](image.png) |
+| *Compilación exitosa y validación de casos base en tiempo real.* | *Visualización interactiva y escalabilidad demostrada en Colab.* |
+
+> [!TIP]
+> **Observación Técnica**: Nótese la diferencia en los tiempos de respuesta mostrados en las capturas, lo que corrobora el análisis de desempeño realizado previamente en este reporte.
 
 ## 🔗 Repositorio
 👉 [GitHub: ADA_P3](https://github.com/TU_USUARIO/ADA_P3)
